@@ -1,0 +1,7 @@
+{
+  "name": "ONYX ERP - Manufacturing & Supply Chain",
+  "description": "A comprehensive React-based ERP for ONYX MACHINERR PVT LTD, covering Purchase, Store, Workshop, QC, and Dispatch with automated document generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
